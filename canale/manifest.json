@@ -2,7 +2,7 @@
   "canale": "CarCode Hybrid",
   "linea": "hybrid",
   "creato": "2026-12-17",
-  "note": "Le versioni sotto sono quelle pubblicate nelle release di questo repository (aggiornato 2026-12-18 alla Scanner Hybrid 16).",
+  "note": "Le versioni sotto sono quelle pubblicate nelle release di questo repository (aggiornato 2026-12-18 alla Pack Hybrid 10).",
   "app": {
     "windows": {
       "nome": "CarCode Windows Hybrid",
@@ -16,7 +16,7 @@
     },
     "pack": {
       "nome": "CarCode Pack Hybrid",
-      "versione_corrente": "1.34-hybrid.9",
+      "versione_corrente": "1.34-hybrid.10",
       "cartella": "pack/"
     },
     "supervisor_android": {
