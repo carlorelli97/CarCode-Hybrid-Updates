@@ -2,11 +2,11 @@
   "canale": "CarCode Hybrid",
   "linea": "hybrid",
   "creato": "2026-12-17",
-  "note": "Base iniziale del canale. Le versioni sotto sono le ultime consegnate a Carlo in locale; i pacchetti verranno caricati qui solo su sua decisione.",
+  "note": "Le versioni sotto sono quelle pubblicate nelle release di questo repository (aggiornato 2026-12-18 alla Windows Hybrid 11).",
   "app": {
-    "windows": { "nome": "CarCode Windows Hybrid", "versione_corrente": "8.5.84-hybrid.5", "cartella": "windows/" },
-    "scanner": { "nome": "CarCode Scanner Hybrid", "versione_corrente": "3.0.36-hybrid.9", "cartella": "scanner/" },
-    "pack": { "nome": "CarCode Pack Hybrid", "versione_corrente": "1.34-hybrid.5", "cartella": "pack/" },
+    "windows": { "nome": "CarCode Windows Hybrid", "versione_corrente": "8.5.84-hybrid.11", "cartella": "windows/" },
+    "scanner": { "nome": "CarCode Scanner Hybrid", "versione_corrente": "3.0.36-hybrid.15", "cartella": "scanner/" },
+    "pack": { "nome": "CarCode Pack Hybrid", "versione_corrente": "1.34-hybrid.9", "cartella": "pack/" },
     "supervisor_android": { "nome": "CarCode Supervisor Hybrid Android", "versione_corrente": "0.3.2-hybrid.3", "cartella": "supervisor/" },
     "supervisor_windows": { "nome": "CarCode Supervisor Hybrid Windows", "versione_corrente": "0.3.2-hybrid.2", "cartella": "supervisor/" }
   }
