@@ -2,11 +2,11 @@
   "canale": "CarCode Hybrid",
   "linea": "hybrid",
   "creato": "2026-12-17",
-  "note": "Le versioni sotto sono quelle pubblicate nelle release di questo repository (aggiornato 2026-12-19 alla Windows Hybrid 22).",
+  "note": "Le versioni sotto sono quelle pubblicate nelle release di questo repository (aggiornato 2026-12-19 alla Windows Hybrid 23).",
   "app": {
     "windows": {
       "nome": "CarCode Windows Hybrid",
-      "versione_corrente": "8.5.84-hybrid.22",
+      "versione_corrente": "8.5.84-hybrid.23",
       "cartella": "windows/"
     },
     "scanner": {
