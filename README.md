@@ -4,7 +4,7 @@ Canale di aggiornamento dedicato alla linea **CarCode Hybrid** (icone con base r
 
 ## Regole del canale
 
-- Repository **privato**: contiene solo la base e i manifest degli aggiornamenti Hybrid.
+- Repository **pubblico**: chiunque può vedere le release e scaricare i pacchetti di installazione e aggiornamento della linea Hybrid. Per usare le applicazioni serve comunque la licenza aziendale CarCode e l’attivazione prevista: scaricare un pacchetto non attiva il programma.
 - Lo sviluppo resta **in locale**; qui arrivano solo i pacchetti Hybrid pronti e verificati, quando Carlo lo decide.
 - Nessuna GitHub Action per Hybrid.
 - Ogni versione ha nome file unico e numero di versione univoco.
