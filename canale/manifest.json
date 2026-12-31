@@ -2,7 +2,7 @@
   "canale": "CarCode Hybrid",
   "linea": "hybrid",
   "creato": "2026-12-17",
-  "note": "Le versioni sotto sono quelle pubblicate nelle release di questo repository (aggiornato 2026-12-31 alla Scanner Hybrid 38 e Pack Hybrid 31).",
+  "note": "Le versioni sotto sono quelle pubblicate nelle release di questo repository (aggiornato 2026-12-31 alla CarCode Carol 26).",
   "app": {
     "windows": {
       "nome": "CarCode Windows Hybrid",
@@ -21,7 +21,7 @@
     },
     "carol": {
       "nome": "CarCode Carol",
-      "versione_corrente": "1.0-hybrid.25",
+      "versione_corrente": "1.0-hybrid.26",
       "cartella": "carol/"
     },
     "supervisor_android": {
