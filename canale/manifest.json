@@ -1,38 +1,38 @@
 {
- "canale": "CarCode Hybrid",
- "linea": "hybrid",
- "creato": "2026-12-17",
- "note": "Le versioni sotto sono quelle pubblicate nelle release di questo repository (aggiornato 2026-12-31 alla Windows 128).",
- "app": {
-  "windows": {
-   "nome": "CarCode Windows Hybrid",
-   "versione_corrente": "8.5.84-hybrid.128",
-   "cartella": "windows/"
-  },
-  "scanner": {
-   "nome": "CarCode Scanner Hybrid",
-   "versione_corrente": "3.0.36-hybrid.39",
-   "cartella": "scanner/"
-  },
-  "pack": {
-   "nome": "CarCode Pack Hybrid",
-   "versione_corrente": "1.34-hybrid.33",
-   "cartella": "pack/"
-  },
-  "carol": {
-   "nome": "CarCode Carol",
-   "versione_corrente": "1.0-hybrid.27",
-   "cartella": "carol/"
-  },
-  "supervisor_android": {
-   "nome": "CarCode Supervisor Hybrid Android",
-   "versione_corrente": "0.3.2-hybrid.3",
-   "cartella": "supervisor/"
-  },
-  "supervisor_windows": {
-   "nome": "CarCode Supervisor Hybrid Windows",
-   "versione_corrente": "0.3.2-hybrid.2",
-   "cartella": "supervisor/"
-  }
- }
+    "canale": "CarCode Hybrid",
+    "linea": "hybrid",
+    "creato": "2026-12-17",
+    "note": "Le versioni sotto sono quelle pubblicate nelle release di questo repository (aggiornato 2026-12-31 alla Windows 129).",
+    "app": {
+        "windows": {
+            "nome": "CarCode Windows Hybrid",
+            "versione_corrente": "8.5.84-hybrid.129",
+            "cartella": "windows/"
+        },
+        "scanner": {
+            "nome": "CarCode Scanner Hybrid",
+            "versione_corrente": "3.0.36-hybrid.39",
+            "cartella": "scanner/"
+        },
+        "pack": {
+            "nome": "CarCode Pack Hybrid",
+            "versione_corrente": "1.34-hybrid.33",
+            "cartella": "pack/"
+        },
+        "carol": {
+            "nome": "CarCode Carol",
+            "versione_corrente": "1.0-hybrid.27",
+            "cartella": "carol/"
+        },
+        "supervisor_android": {
+            "nome": "CarCode Supervisor Hybrid Android",
+            "versione_corrente": "0.3.2-hybrid.3",
+            "cartella": "supervisor/"
+        },
+        "supervisor_windows": {
+            "nome": "CarCode Supervisor Hybrid Windows",
+            "versione_corrente": "0.3.2-hybrid.2",
+            "cartella": "supervisor/"
+        }
+    }
 }
