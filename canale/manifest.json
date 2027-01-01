@@ -23,16 +23,6 @@
             "nome": "CarCode Carol",
             "versione_corrente": "1.0-hybrid.27",
             "cartella": "carol/"
-        },
-        "supervisor_android": {
-            "nome": "CarCode Supervisor Hybrid Android",
-            "versione_corrente": "0.3.2-hybrid.3",
-            "cartella": "supervisor/"
-        },
-        "supervisor_windows": {
-            "nome": "CarCode Supervisor Hybrid Windows",
-            "versione_corrente": "0.3.2-hybrid.2",
-            "cartella": "supervisor/"
         }
     }
 }
