@@ -2,21 +2,21 @@
     "canale": "CarCode Hybrid",
     "linea": "hybrid",
     "creato": "2026-12-17",
-    "note": "Le versioni sotto sono quelle pubblicate nelle release di questo repository (aggiornato 2027-01-02 alla Windows 138).",
+    "note": "Le versioni sotto sono quelle pubblicate nelle release di questo repository (aggiornato 2027-01-02 alla Windows 139).",
     "app": {
         "windows": {
             "nome": "CarCode Windows Hybrid",
-            "versione_corrente": "8.5.84-hybrid.138",
+            "versione_corrente": "8.5.84-hybrid.139",
             "cartella": "windows/"
         },
         "scanner": {
             "nome": "CarCode Scanner Hybrid",
-            "versione_corrente": "3.0.36-hybrid.41",
+            "versione_corrente": "3.0.36-hybrid.42",
             "cartella": "scanner/"
         },
         "pack": {
             "nome": "CarCode Pack Hybrid",
-            "versione_corrente": "1.34-hybrid.36",
+            "versione_corrente": "1.34-hybrid.37",
             "cartella": "pack/"
         },
         "carol": {
